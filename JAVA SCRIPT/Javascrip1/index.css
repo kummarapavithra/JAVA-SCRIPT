@@ -1,0 +1,13 @@
+#clickMe{
+    background-color: rgb(83, 83, 167);
+    color: white;
+    padding: 10px 20px;
+    border: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#image{
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
